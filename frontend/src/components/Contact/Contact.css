@@ -1,0 +1,5 @@
+.input-width {
+    width: 80%; /* Adjust this value to control the input width */
+    margin-left: auto;
+    margin-right: auto;
+}
